@@ -9,6 +9,58 @@
 #         for example: 'Read [*Title*](https://arxiv.org/abs/...) by A. Author
 #         and B. Author (2024): one line on what stood out.'
 
+- date: "Dec 2026"
+  type: research
+  text: "Completed a round of prospective experiments comparing repair and resampling after LLM code-generation failures, with Bayesian model checks and revisions, for STCS GR6701 Probabilistic Models and Machine Learning. I am preparing the course-project report and poster."
+  fr:
+    date: "déc. 2026"
+    text: "Réalisation d’une série d’expériences prospectives comparant la réparation et le rééchantillonnage après des échecs de génération de code par de grands modèles de langage, avec vérification et révision de modèles bayésiens, dans le cadre du cours STCS GR6701 Probabilistic Models and Machine Learning. Le rapport et le poster du projet de cours sont en préparation."
+  ja:
+    date: "2026年12月"
+    text: "STCS GR6701「確率モデルと機械学習」の授業プロジェクトで、大規模言語モデルによるコード生成の失敗後に修正する方法と再生成する方法を比較する一連の前向き実験と、ベイズモデルの検証・修正を終えた。現在、プロジェクトのレポートとポスターを準備している。"
+  zh:
+    date: "2026年12月"
+    text: "在 STCS GR6701 概率模型与机器学习课程项目中，围绕大语言模型代码生成失败后的修复与重新采样，完成一轮前瞻实验和贝叶斯模型检验与修订，目前正在整理项目报告和海报。"
+
+- date: "Dec 2026"
+  type: project
+  text: "Launched [ArtVenn’s personalized Discover feed](https://artvenn.com) on December 2, using selected interest tags and device-specific browsing queues. Also began developing a native Android app, starting with catalog browsing, accounts and personal profiles."
+  fr:
+    date: "déc. 2026"
+    text: "Mise en ligne, le 2 décembre, du [fil de découverte personnalisé d’ArtVenn](https://artvenn.com), fondé sur les centres d’intérêt choisis et une file de consultation propre à chaque appareil. Début du développement d’une application Android native, avec la consultation du catalogue, les comptes et les profils personnels."
+  ja:
+    date: "2026年12月"
+    text: "12月2日、選択した興味タグと端末ごとの閲覧キューを使う[ArtVennのパーソナライズされた発見フィード](https://artvenn.com)を公開した。カタログ閲覧、アカウント、個人プロフィールから、Androidネイティブアプリの開発にも着手した。"
+  zh:
+    date: "2026年12月"
+    text: "12月2日，上线了[由于艺 / ArtVenn 的个性化发现页](https://artvenn.com)，根据用户选择的兴趣标签安排内容，并维持设备端浏览队列。同时开始开发 Android 原生应用，逐步加入目录浏览、账户和个人主页功能。"
+
+- date: "Nov 2026"
+  type: project
+  text: "Completed Housing Tenure and Financial Resilience as a group project for STAT GR5291 Advanced Data Analysis. Using the Federal Reserve’s 2024 SHED data, we compared renters’ and homeowners’ reported payment methods for a $400 emergency expense, examined age differences and model calibration, and prepared reproducible R analyses."
+  fr:
+    date: "nov. 2026"
+    text: "Réalisation de Housing Tenure and Financial Resilience, un projet de groupe du cours STAT GR5291 Advanced Data Analysis. À partir des données SHED 2024 de la Réserve fédérale, nous avons comparé les modes de paiement déclarés par les locataires et les propriétaires pour une dépense imprévue de 400 dollars, étudié les différences selon l’âge et la calibration des modèles, et préparé des analyses reproductibles en R."
+  ja:
+    date: "2026年11月"
+    text: "STAT GR5291「上級データ解析」のグループプロジェクト「Housing Tenure and Financial Resilience」を完成させた。連邦準備制度の2024年SHEDデータを用い、400ドルの緊急支出に対して賃借人と持ち家世帯が回答した支払い方法、年齢による違い、モデルのキャリブレーションを調べ、Rで再現可能な分析をまとめた。"
+  zh:
+    date: "2026年11月"
+    text: "完成 STAT GR5291 高级数据分析课程的小组项目 Housing Tenure and Financial Resilience。基于美联储 2024 年 SHED 数据，比较租客与房主自述的400美元应急支出支付方式，分析年龄差异与模型校准，并整理可复现的 R 分析。"
+
+- date: "Nov 2026"
+  type: life
+  text: "Worked on Fall 2027 Ph.D. applications, revisiting past projects and experiences and clarifying the research questions I hope to pursue."
+  fr:
+    date: "nov. 2026"
+    text: "Préparation des candidatures en doctorat pour la rentrée 2027, en revenant sur mes projets et expériences et en précisant les questions de recherche que je souhaite poursuivre."
+  ja:
+    date: "2026年11月"
+    text: "2027年秋入学の博士課程出願に向けた準備を進めている。これまでのプロジェクトや経験を振り返り、今後取り組みたい研究上の問いを整理している。"
+  zh:
+    date: "2026年11月"
+    text: "进入2027年秋季入学的博士申请季，重新梳理过去的项目与经历，也逐渐明确未来希望研究的问题。"
+
 - date: "Nov 2026"
   type: research
   text: "Started a [research project on value of computation in computation-delayed Markov decision processes](/research/) with Professor Vineet Goyal in Columbia University’s Department of Industrial Engineering and Operations Research, studying multi-fidelity simulation verification when the state evolves during computation."
